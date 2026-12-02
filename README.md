@@ -46,6 +46,3 @@ flowchart LR
 
 - Guardar las contraseñas con hash en lugar de texto plano.
 - Sincronizar los datos con un servidor para que enfermería los reciba en tiempo real.
-
----
-Proyecto académico · Desarrollado por **Brayan Onofre Calle** · [Portafolio](https://bonofreproyectos.cl)
